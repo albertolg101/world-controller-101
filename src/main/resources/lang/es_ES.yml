@@ -1,0 +1,39 @@
+errors:
+  invalid_world_name_format: "<red>El nombre del mundo solo puede contener <gray>a-z</gray>, <gray>0-9</gray>, <gray>_</gray> o <gray>-</gray> (máx. 26 caracteres).</red>"
+
+  world_already_loaded: "<red>Ya hay un mundo cargado con el nombre <yellow><world></yellow>.</red>"
+
+  world_already_exists: "<red>Ya existe una carpeta de mundo con el nombre <yellow><world></yellow>.</red>"
+
+  unknown_minigame: "<red>El minijuego <yellow><minigame></yellow> no existe.</red>"
+
+  world_creation_failed: "<red>No se pudo crear el mundo <yellow><world></yellow>.</red>"
+
+  world_not_found: "<red>No se encontró ningún mundo con el nombre <yellow><world></yellow>.</red>"
+
+  world_delete_failed: "<red>No se pudo eliminar el mundo <yellow><world></yellow>.</red>"
+
+  player_only: "<red>Este comando solo puede ser ejecutado por un jugador.</red>"
+
+  already_in_minigame: "<red>Ya estás participando en un minijuego.</red>"
+
+  not_in_minigame: "<red>No estás en ningún minijuego.</red>"
+
+messages:
+  minigame_world_creating: "<gray>Creando mundo <yellow><world></yellow> para el minijuego <yellow><minigame></yellow>...</gray>"
+
+  minigame_world_created: "<green>Se ha creado el mundo <yellow><world></yellow> para el minijuego <yellow><minigame></yellow>.</green>"
+
+  minigame_list_empty: "<gray>No hay mundos de minijuegos creados.</gray>"
+
+  minigame_list_header: "<yellow><minigame></yellow><white>:</white>"
+
+  minigame_list_entry: "  <gray>-</gray> <white><world></white>"
+
+  world_deleted: "<green>El mundo <yellow><world></yellow> ha sido eliminado.</green>"
+
+  minigame_world_started: "<green>Te has unido al mundo <yellow><world></yellow> (<minigame>).</green>"
+
+  minigame_world_finished: "<green>Has salido del minijuego.</green>"
+
+  minigame_world_deleted_kicked: "<red>El mundo del minijuego en el que estabas ha sido eliminado.</red>"

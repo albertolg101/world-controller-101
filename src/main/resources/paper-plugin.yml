@@ -1,0 +1,21 @@
+name: WorldController101
+version: '1.0-SNAPSHOT'
+main: com.cubancore.paper.worldController101.WorldController101
+api-version: '1.21'
+
+permissions:
+  worldcontroller101.minigame.createWorld:
+    description: Allows creating a minigame world
+    default: op
+  worldcontroller101.minigame.list:
+    description: Allows listing minigame worlds
+    default: op
+  worldcontroller101.minigame.deleteWorld:
+    description: Allows deleting a minigame world
+    default: op
+  worldcontroller101.minigame.start:
+    description: Allows joining a minigame world
+    default: op
+  worldcontroller101.minigame.finish:
+    description: Allows leaving a minigame world
+    default: op
